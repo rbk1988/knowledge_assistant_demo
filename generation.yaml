@@ -1,0 +1,10 @@
+questions: eval_questions_v2.xlsx
+retrieval:
+  chunking:  {strategy: heading, min_tokens: 120, target_max: 600, hard_max: 800}
+  embedding: {provider: voyage, model: voyage-4, dim: 1024}
+  include_breadcrumb: true
+  top_k: 8
+generation:
+  model: claude-sonnet-5-5
+  max_tokens: 1500
+  timeout_s: 30

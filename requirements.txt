@@ -1,0 +1,8 @@
+streamlit>=1.46
+anthropic
+voyageai
+numpy
+pyyaml
+python-dotenv
+tiktoken
+httpx
